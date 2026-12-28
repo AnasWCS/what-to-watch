@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anaswcs.github.io/what-to-watch/sitemap.xml
